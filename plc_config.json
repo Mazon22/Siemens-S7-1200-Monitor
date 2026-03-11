@@ -1,0 +1,8 @@
+{
+  "ip_address": "192.168.1.10",
+  "rack": 0,
+  "slot": 1,
+  "tcp_port": 102,
+  "param_db": 1,
+  "param_count": 50
+}
